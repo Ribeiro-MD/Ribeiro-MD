@@ -30,7 +30,6 @@ Comecei com plugins para servidores de Minecraft, passei para mods de cliente em
 
 - 🎣 A manter os meus mods publicados no **CurseForge** — Fish Notifier, Item Seeker, FavServer e Kick Notifier
 - ⌨️ A desenvolver o **DMR | KB Macro**, remapeamento de teclas e macros ao nível do kernel no Linux
-- 📝 A construir o **RibeiroPad**, um bloco de notas Android sem conta nem nuvem
 - 💬 Português e inglês
 
 ---
@@ -79,23 +78,6 @@ Muda o que uma tecla física (ou botão do rato) faz. Carregas em R e o PC receb
 <tr>
 <td width="50%" valign="top">
 
-### 📝 RibeiroPad
-
-[![Plataforma](https://img.shields.io/badge/Android-nativo-a8456a?style=for-the-badge&labelColor=1a0016)]()
-[![Privacidade](https://img.shields.io/badge/Sem_conta-sem_nuvem-c9779a?style=for-the-badge&labelColor=1a0016)]()
-
-Bloco de notas que guarda tudo no telemóvel, com notas privadas que só abrem com a impressão digital ou o PIN.
-
-- 🔒 Notas privadas fora das etiquetas e das pré-visualizações
-- 🏷️ Várias categorias por nota e etiquetas automáticas com `#palavra`
-- ✅ Checklists, anexos, widget no ecrã inicial e 7 temas
-
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
 ### 🖼️ [ASCII Art by RibeiroMD](https://ribeiro-md.github.io/ASCIIartDMR/)
 
 [![Webapp](https://img.shields.io/badge/Webapp-testa_aqui-a8456a?style=for-the-badge&labelColor=1a0016)](https://ribeiro-md.github.io/ASCIIartDMR/)
@@ -112,8 +94,6 @@ Transforma qualquer imagem em arte feita de caracteres, direto no browser — se
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🧹 [TwitterTweaks](https://ribeiro-md.github.io/TwitterTweaks/)
@@ -129,6 +109,8 @@ Scripts de consola para limpar a tua conta do X (Twitter) em massa, com um limit
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🔧 DMR Porter
