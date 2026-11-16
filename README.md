@@ -137,7 +137,7 @@ Ajuda a portar mods Fabric de 1.21.11 para 26.x. Trata das mudanças repetitivas
 | Projeto | O que é | Tecnologias |
 |---|---|---|
 | [Item Seeker](https://www.curseforge.com/minecraft/mc-mods/item-seeker) | Encontra e seleciona um item pelo nome em qualquer inventário aberto | Java · Fabric |
-| [FavServer](https://www.curseforge.com/minecraft/mc-mods/favserver) | Troca o botão do Realms por um botão para o teu servidor favorito | Java · Fabric |
+| [FavServer](https://www.curseforge.com/minecraft/mc-mods/favserver) | Troca o botão do Realms por um botão para o teu servidor favorito | Java · Fabric · Quilt · NeoForge · Forge |
 | [Kick Notifier](https://ribeiro-md.github.io/Kick-Notifier-Web/) | Avisa-te no Discord quando és desconectado de um servidor | Java · Fabric |
 | DMR Chat | Responde sozinho aos minijogos de chat de um servidor | Java · Fabric |
 | Anti IA-Slop | Extensão que avisa quando estás num site suspeito de burla ou phishing | JavaScript |
