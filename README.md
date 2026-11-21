@@ -28,7 +28,7 @@
 
 Comecei com plugins para servidores de Minecraft, passei para mods de cliente em Fabric e hoje faço de tudo um pouco: apps Android, ferramentas para Linux e scripts que automatizam o que é chato de fazer à mão.
 
-- 🎣 A manter os meus mods publicados no **CurseForge** — Fish Notifier, Item Seeker, FavServer e Kick Notifier
+- 🎣 A manter os meus mods publicados no **CurseForge** — Fish Notifier, Immersive Ride, Item Seeker, FavServer e Kick Notifier
 - ⌨️ A desenvolver o **DMR | KB Macro**, remapeamento de teclas e macros ao nível do kernel no Linux
 - 💬 Português e inglês
 
@@ -45,6 +45,7 @@ Comecei com plugins para servidores de Minecraft, passei para mods de cliente em
 [![Versão](https://img.shields.io/badge/Versão-1.6-a8456a?style=for-the-badge&labelColor=1a0016)](https://www.curseforge.com/minecraft/mc-mods/fish-notifier)
 [![Minecraft](https://img.shields.io/badge/Minecraft-26.2-c9779a?style=for-the-badge&labelColor=1a0016)](https://www.curseforge.com/minecraft/mc-mods/fish-notifier)
 [![CurseForge](https://img.shields.io/badge/CurseForge-publicado-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/fish-notifier)
+[![Downloads](https://img.shields.io/badge/Downloads-168-F16436?style=for-the-badge&labelColor=1a0016)](https://www.curseforge.com/minecraft/mc-mods/fish-notifier)
 
 Mod de cliente que te avisa no momento certo durante a pesca, para não teres de olhar para o ecrã o tempo todo.
 
@@ -136,9 +137,10 @@ Ajuda a portar mods Fabric de 1.21.11 para 26.x. Trata das mudanças repetitivas
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
-| [Item Seeker](https://www.curseforge.com/minecraft/mc-mods/item-seeker) | Encontra e seleciona um item pelo nome em qualquer inventário aberto | Java · Fabric |
-| [FavServer](https://www.curseforge.com/minecraft/mc-mods/favserver) | Troca o botão do Realms por um botão para o teu servidor favorito | Java · Fabric · Quilt · NeoForge · Forge |
-| [Kick Notifier](https://ribeiro-md.github.io/Kick-Notifier-Web/) | Avisa-te no Discord quando és desconectado de um servidor | Java · Fabric |
+| [Immersive Ride](https://www.curseforge.com/minecraft/mc-mods/immersive-ride) · ⬇ 162 | Dá vida à câmara quando andas a cavalo: inclinação nas curvas, balanço do galope e impacto ao aterrar | Java · Fabric · NeoForge |
+| [Item Seeker](https://www.curseforge.com/minecraft/mc-mods/item-seeker) · ⬇ 69 | Encontra e seleciona um item pelo nome em qualquer inventário aberto | Java · Fabric |
+| [FavServer](https://www.curseforge.com/minecraft/mc-mods/favserver) · ⬇ 109 | Troca o botão do Realms por um botão para o teu servidor favorito | Java · Fabric · Quilt · NeoForge · Forge |
+| [Kick Notifier](https://ribeiro-md.github.io/Kick-Notifier-Web/) · ⬇ 56 | Avisa-te no Discord quando és desconectado de um servidor | Java · Fabric |
 | DMR Chat | Responde sozinho aos minijogos de chat de um servidor | Java · Fabric |
 | Anti IA-Slop | Extensão que avisa quando estás num site suspeito de burla ou phishing | JavaScript |
 | WA Scripts | Automações para o WhatsApp Web, como apagar mensagens de um grupo | JavaScript |
