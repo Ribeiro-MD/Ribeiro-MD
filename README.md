@@ -14,11 +14,11 @@
 
 <br>
 
-my minecraft mods on [CurseForge](https://www.curseforge.com/members/ribeiromd/projects), with 1400+ downloads <img src="assets/hot.gif" alt="hot" height="16" align="absmiddle">
+my minecraft mods on [CurseForge](https://www.curseforge.com/members/ribeiromd/projects), with 1400+ downloads <img src="assets/curseforge.svg" alt="CurseForge" height="20" align="absmiddle">
 
 my atual project: [Toco-Kid](https://toco-kid.vercel.app/), chop trees, break rocks and craft your tools <img src="assets/toco.gif" alt="Toco" height="34" align="absmiddle">
 
-everything else is on my [portfolio](https://ribeiromd.vercel.app/) <img src="assets/hot.gif" alt="hot" height="16" align="absmiddle">
+everything else is on my [portfolio](https://ribeiromd.vercel.app/) <img src="assets/ribeiromd-icon.png" alt="RibeiroMD" height="28" align="absmiddle">
 
 <br>
 
