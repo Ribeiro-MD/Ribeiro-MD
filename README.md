@@ -3,7 +3,7 @@
 	<br>
 	<br>
 </div>
-
+# Dev fullstack
 **i make software for android, windows and linux** 🐧&nbsp;&nbsp;<img src="assets/terminal.gif" alt="" height="32" align="absmiddle">
 
 **and many other projects**
