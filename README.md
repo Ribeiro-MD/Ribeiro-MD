@@ -29,7 +29,7 @@ say hi: [devribeiromd@gmail.com](mailto:devribeiromd@gmail.com) · [LinkedIn](ht
 
 <img src="https://komarev.com/ghpvc/?username=Ribeiro-MD&style=flat-square&color=a8456a&label=VISITORS" alt="visitors" width="132" title="counting since 06/12/2026">&nbsp;
 <img src="assets/made-with-java.png" alt="made with java">
-<img src="assets/fabric.png" alt="fabric mods">
+<a href="https://www.curseforge.com/members/ribeiromd/projects"><img src="assets/fabric.png" alt="fabric mods"></a>
 <img src="assets/linux.png" alt="linux now!">
 <img src="assets/firefox.png" alt="best viewed in firefox">
 
