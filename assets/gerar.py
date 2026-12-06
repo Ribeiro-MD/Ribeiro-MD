@@ -235,7 +235,57 @@ def chamas():
     guardar("flames.gif", frames, 90)
 
 
+def nerd():
+    """Carinha nerd a empurrar os óculos para cima com o dedo, fundo transparente."""
+    # Desenha-se em modo "P": o índice 0 é transparente
+    cores = [(0, 0, 0), AMARELO, (122, 62, 30), FUNDO, BRANCO, (255, 196, 140), ROSA_CLARO]
+    TRANSP, CARA, CONTORNO, ESCURO, LENTE, PELE, BRILHO = range(len(cores))
+    paleta = [v for c in cores for v in c] + [0] * (768 - 3 * len(cores))
+
+    def frame(oculos, dedo, brilho):
+        img = Image.new("P", (20, 20), TRANSP)
+        img.putpalette(paleta)
+        d = ImageDraw.Draw(img)
+        d.ellipse([1, 1, 18, 18], fill=CARA, outline=CONTORNO)
+        # boca com os dentes de coelho
+        d.line([7, 13, 12, 13], fill=CONTORNO)
+        d.point([(6, 12), (13, 12)], fill=CONTORNO)
+        d.rectangle([8, 13, 11, 16], fill=LENTE, outline=CONTORNO)
+        d.line([9, 13, 10, 13], fill=CONTORNO)
+        # óculos
+        y = 6 + oculos
+        for x in (3, 11):
+            d.rectangle([x, y, x + 5, y + 4], fill=LENTE, outline=ESCURO)
+            d.rectangle([x + 2, y + 2, x + 3, y + 3], fill=ESCURO)
+        d.line([9, y + 1, 10, y + 1], fill=ESCURO)
+        d.point([(2, y + 1), (17, y + 1)], fill=ESCURO)
+        if brilho:
+            d.point([(4, y + 1), (12, y + 1)], fill=BRILHO)
+            d.point([(17, y - 3), (16, y - 2), (18, y - 2), (17, y - 1), (17, y - 2)], fill=BRILHO)
+        # dedo a subir de baixo até à ponte dos óculos
+        if dedo is not None:
+            d.rectangle([8, dedo, 11, 19], fill=PELE, outline=CONTORNO)
+            punho = min(max(dedo + 5, 16), 18)
+            d.rectangle([6, punho, 13, 19], fill=PELE, outline=CONTORNO)
+            d.rectangle([9, punho, 10, punho], fill=PELE)
+        return img.resize((40, 40), Image.NEAREST)
+
+    # (óculos, dedo, brilho, ms): os óculos escorregam, o dedo empurra-os, brilham
+    passos = [
+        (0, None, False, 700), (1, None, False, 160), (1, 15, False, 90),
+        (1, 9, False, 90), (0, 7, False, 90), (-1, 6, False, 90),
+        (-1, 6, True, 450), (-1, 12, True, 90), (-1, None, True, 500),
+        (0, None, False, 300),
+    ]
+    frames = [frame(o, dd, b) for o, dd, b, _ in passos]
+    frames[0].save(
+        PASTA / "nerd.gif", save_all=True, append_images=frames[1:],
+        duration=[p[3] for p in passos], loop=0, disposal=2, transparency=TRANSP,
+    )
+
+
 if __name__ == "__main__":
+    nerd()
     cabecalho()
     terminal()
     em_construcao()
