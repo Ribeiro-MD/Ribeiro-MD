@@ -18,6 +18,8 @@ my minecraft mods on [CurseForge](https://www.curseforge.com/members/ribeiromd/p
 
 my latest app: [DMR | KB Macro](https://ribeiro-md.github.io/KBMacroWebPage/) <img src="assets/hot.gif" alt="hot" height="16" align="absmiddle">
 
+my pixel art game: [Toco-Kid](https://toco-kid.vercel.app/), chop trees, break rocks and craft your tools <img src="assets/hot.gif" alt="hot" height="16" align="absmiddle">
+
 everything else is on my [portfolio](https://ribeiromd.vercel.app/) <img src="assets/hot.gif" alt="hot" height="16" align="absmiddle">
 
 <br>
