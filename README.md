@@ -15,7 +15,7 @@
 
 <br>
 
-my minecraft mods on [CurseForge](https://www.curseforge.com/members/ribeiromd/projects), with 1400+ downloads <img src="assets/curseforge.svg" alt="CurseForge" height="20" align="absmiddle">
+my minecraft mods on [CurseForge](https://www.curseforge.com/members/ribeiromd/projects), with 1500+ downloads <img src="assets/curseforge.svg" alt="CurseForge" height="20" align="absmiddle">
 
 my atual project: [Toco-Kid](https://toco-kid.vercel.app/), the best survival RPG in pixel style!! <img src="assets/toco.gif" alt="Toco" height="34" align="absmiddle">
 
