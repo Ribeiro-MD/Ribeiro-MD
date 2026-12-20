@@ -27,8 +27,8 @@ say hi: [devribeiromd@gmail.com](mailto:devribeiromd@gmail.com) · [LinkedIn](ht
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=Ribeiro-MD&style=flat-square&color=a8456a&label=VISITORS&base=2014" alt="visitors" width="132" title="visitors">&nbsp;
-<a href="https://github.com/Ribeiro-MD?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/Ribeiro-MD?affiliations=OWNER&style=flat-square&color=a8456a&label=STARS" alt="total stars" height="26" title="total stars"></a>&nbsp;
+<img src="https://komarev.com/ghpvc/?username=Ribeiro-MD&style=flat-square&color=a8456a&label=VISITORS&base=2014" alt="visitors" width="159" title="visitors">&nbsp;
+<a href="https://github.com/Ribeiro-MD?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/Ribeiro-MD?affiliations=OWNER&style=flat-square&color=a8456a&label=STARS" alt="total stars" width="109" title="total stars"></a>&nbsp;
 <img src="assets/made-with-java.png" alt="made with java">
 <a href="https://www.curseforge.com/members/ribeiromd/projects"><img src="assets/fabric.png" alt="fabric mods"></a>
 <img src="assets/linux.png" alt="linux now!">
