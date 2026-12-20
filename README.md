@@ -1,46 +1,28 @@
-<div align="center">
-	<img src="assets/ribeiromd.gif" alt="RibeiroMD">
-	<br>
-	<br>
-</div>
+# RibeiroMD
 
-# <img src="assets/nerd.gif" alt="🤓" height="40" align="absmiddle"> Dev Full Stack
-**i make software for web, android, windows and linux** 🐧&nbsp;&nbsp;<img src="assets/terminal.gif" alt="" height="32" align="absmiddle">
+**Full-stack developer based in Lisbon, Portugal.**
+I build Android apps, Linux tools, websites and Minecraft mods.
 
-<p align="center">
-  <img src="assets/skills.svg" alt="Java, Kotlin, Android, Python, TypeScript, JavaScript, React, HTML, CSS, Node.js, Firebase, Vercel, Git, Cloudflare">
-</p>
+[Portfolio](https://ribeiromd.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/daniel-ribeiro-5b532934a/) · [Email](mailto:devribeiromd@gmail.com)
 
-**some of my projects:**
+## Selected projects
 
-<p align="center">
-  <a href="https://github.com/Ribeiro-MD/CamWire"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-camwire-light.svg"><img src="assets/card-camwire.svg" alt="CamWire: your Android phone as a webcam for your Linux PC" width="270"></picture></a>
-  <a href="https://github.com/Ribeiro-MD/DMR-Remote"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-dmr-remote-light.svg"><img src="assets/card-dmr-remote.svg" alt="DMR Remote: control your PC and AI agents from your phone" width="270"></picture></a>
-  <a href="https://github.com/Ribeiro-MD/DeskStats"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-deskstats-light.svg"><img src="assets/card-deskstats.svg" alt="DeskStats: your PC's CPU, GPU, RAM and temperatures in an Android widget" width="270"></picture></a>
-</p>
+| Project | What it does | Platforms |
+| :-- | :-- | :-- |
+| **[CamWire](https://github.com/Ribeiro-MD/CamWire)** | Turns an Android phone into a webcam for a Linux PC, over USB, Wi-Fi or Tailscale | Android, Linux |
+| **[DMR Remote](https://github.com/Ribeiro-MD/DMR-Remote)** | Controls a PC and its AI agents from a phone, with a real terminal | Android, Arch Linux |
+| **[DeskStats](https://github.com/Ribeiro-MD/DeskStats)** | Shows a PC's CPU, GPU, RAM and temperatures in an Android widget | Android, Linux |
+| **[Voxel2Pixel](https://voxel2pixel.vercel.app/)** | Converts 3D models and images into pixel art and spritesheets | Web |
+| **[Minecraft mods](https://www.curseforge.com/members/ribeiromd/projects)** | Mods published on CurseForge | Minecraft Java |
 
-<br>
+**Currently working on** [Toco-Kid](https://toco-kid.vercel.app/), a pixel-art survival RPG.
 
-<img src="assets/under-construction.gif" alt="under construction">
+## Tech stack
 
-<br>
+<img width="560" src="assets/skills.svg" alt="Java, Kotlin, Android, Python, TypeScript, JavaScript, React, HTML, CSS, Node.js, Firebase, Vercel, Git, Cloudflare">
 
-my minecraft mods on [CurseForge](https://www.curseforge.com/members/ribeiromd/projects), with 1500+ downloads <img src="assets/curseforge.svg" alt="CurseForge" height="20" align="absmiddle">
+## Contact
 
-my current project: [Toco-Kid](https://toco-kid.vercel.app/), the best survival RPG in pixel style!! <img src="assets/toco.gif" alt="Toco" height="34" align="absmiddle">
+Have a project in mind, or feedback on one of mine? Write to [devribeiromd@gmail.com](mailto:devribeiromd@gmail.com).
 
-everything else is on my [portfolio](https://ribeiromd.vercel.app/) <img src="assets/ribeiromd-icon.png" alt="RibeiroMD" height="28" align="absmiddle">
-
-<br>
-
-say hi: [devribeiromd@gmail.com](mailto:devribeiromd@gmail.com) · [LinkedIn](https://www.linkedin.com/in/daniel-ribeiro-5b532934a/)
-
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=Ribeiro-MD&style=flat-square&color=a8456a&label=VISITORS&base=2014" alt="visitors" width="159" title="visitors">&nbsp;
-<a href="https://github.com/Ribeiro-MD?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/Ribeiro-MD?affiliations=OWNER&style=flat-square&color=a8456a&label=STARS" alt="total stars" width="109" title="total stars"></a>&nbsp;
-<img src="assets/made-with-java.png" alt="made with java">
-
-<img src="assets/linux.png" alt="linux now!">
-
-<img src="assets/flames.gif" alt="" width="100%">
+<img src="https://komarev.com/ghpvc/?username=Ribeiro-MD&style=flat-square&color=a8456a&label=VISITORS&base=2014" alt="visitors" width="159" title="visitors">
