@@ -11,9 +11,11 @@
 
 **some of my projects:**
 
-- [CamWire](https://github.com/Ribeiro-MD/CamWire): use your Android phone as a webcam for your Linux PC
-- [DMR Remote](https://github.com/Ribeiro-MD/DMR-Remote): control your PC and AI agents from your phone
-- [DeskStats](https://github.com/Ribeiro-MD/DeskStats): your PC's CPU, GPU, RAM and temperatures in an Android widget
+<p align="center">
+  <a href="https://github.com/Ribeiro-MD/CamWire"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-camwire-light.svg"><img src="assets/card-camwire.svg" alt="CamWire: your Android phone as a webcam for your Linux PC" width="270"></picture></a>
+  <a href="https://github.com/Ribeiro-MD/DMR-Remote"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-dmr-remote-light.svg"><img src="assets/card-dmr-remote.svg" alt="DMR Remote: control your PC and AI agents from your phone" width="270"></picture></a>
+  <a href="https://github.com/Ribeiro-MD/DeskStats"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-deskstats-light.svg"><img src="assets/card-deskstats.svg" alt="DeskStats: your PC's CPU, GPU, RAM and temperatures in an Android widget" width="270"></picture></a>
+</p>
 
 <br>
 
