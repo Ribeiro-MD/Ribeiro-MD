@@ -7,7 +7,9 @@
 # <img src="assets/nerd.gif" alt="🤓" height="40" align="absmiddle"> Dev Full Stack
 **i make software for web, android, windows and linux** 🐧&nbsp;&nbsp;<img src="assets/terminal.gif" alt="" height="32" align="absmiddle">
 
-<img src="assets/skills.svg" alt="Java, Kotlin, Android, Python, TypeScript, JavaScript, React, HTML, CSS, Node.js, Firebase, Vercel, Git, Cloudflare">
+<p align="center">
+  <img src="assets/skills.svg" alt="Java, Kotlin, Android, Python, TypeScript, JavaScript, React, HTML, CSS, Node.js, Firebase, Vercel, Git, Cloudflare">
+</p>
 
 **some of my projects:**
 
