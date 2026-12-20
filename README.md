@@ -19,7 +19,7 @@ I build Android apps, Linux tools, websites and Minecraft mods.
 
 ## Tech stack
 
-<img width="560" src="assets/skills.svg" alt="Java, Kotlin, Android, Python, TypeScript, JavaScript, React, HTML, CSS, Node.js, Firebase, Vercel, Git, Cloudflare">
+<img width="640" src="assets/skills.svg" alt="Java, Kotlin, C#, Python, TypeScript, JavaScript, HTML, CSS, Android, React, Node.js, Firebase, Vercel, Cloudflare, Git, Linux">
 
 ## Contact
 
