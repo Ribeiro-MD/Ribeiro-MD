@@ -7,7 +7,11 @@
 # <img src="assets/nerd.gif" alt="🤓" height="40" align="absmiddle"> Dev Full Stack
 **i make software for web, android, windows and linux** 🐧&nbsp;&nbsp;<img src="assets/terminal.gif" alt="" height="32" align="absmiddle">
 
-**and many other projects**
+**some of my projects:**
+
+- [CamWire](https://github.com/Ribeiro-MD/CamWire): use your Android phone as a webcam for your Linux PC
+- [DMR Remote](https://github.com/Ribeiro-MD/DMR-Remote): control your PC and AI agents from your phone
+- [DeskStats](https://github.com/Ribeiro-MD/DeskStats): your PC's CPU, GPU, RAM and temperatures in an Android widget
 
 <br>
 
