@@ -32,6 +32,5 @@ say hi: [devribeiromd@gmail.com](mailto:devribeiromd@gmail.com) · [LinkedIn](ht
 <img src="assets/made-with-java.png" alt="made with java">
 <a href="https://www.curseforge.com/members/ribeiromd/projects"><img src="assets/fabric.png" alt="fabric mods"></a>
 <img src="assets/linux.png" alt="linux now!">
-<img src="assets/firefox.png" alt="best viewed in firefox">
 
 <img src="assets/flames.gif" alt="" width="100%">
