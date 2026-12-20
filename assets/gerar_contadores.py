@@ -7,7 +7,7 @@ TEXTO = {"": "#f0f6fc", "-light": "#1e1b2e"}  # modo escuro e modo claro
 # ficheiro, texto, número (None: o número vem do shields.io, ao lado), largura do texto
 CONTADORES = [
     ("visitors", "VISITORS", None, 80),
-    ("websites", "WEBSITES BUILT", "12", 138),
+    ("websites", "WEBSITES BUILT", "14", 138),
     ("qol-apps", "QOL APPS", "12", 78),
 ]
 
