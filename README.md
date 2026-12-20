@@ -25,4 +25,6 @@ I build Android apps, Linux tools, websites and Minecraft mods.
 
 Have a project in mind, or feedback on one of mine? Write to [devribeiromd@gmail.com](mailto:devribeiromd@gmail.com).
 
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/websites-light.svg"><img src="assets/websites.svg" alt="12 websites built"></picture>&nbsp;
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/qol-apps-light.svg"><img src="assets/qol-apps.svg" alt="12 quality-of-life apps"></picture>&nbsp;
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/visitors-light.svg"><img src="assets/visitors.svg" alt="visitors"></picture><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fkomarev.com%2Fghpvc%2F%3Fusername%3DRibeiro-MD%26base%3D2014%26style%3Dflat-square&amp;query=%28%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%29%5B4%5D&amp;label=&amp;style=for-the-badge&amp;color=3b3557" alt="visitor count"><img src="https://komarev.com/ghpvc/?username=Ribeiro-MD&amp;base=2014&amp;style=pixel" alt="">
