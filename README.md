@@ -13,7 +13,7 @@ I build Android apps, Linux tools, websites and Minecraft mods.
 | **[DMR Remote](https://github.com/Ribeiro-MD/DMR-Remote)** | Controls a PC and its AI agents from a phone, with a real terminal | Android, Arch Linux |
 | **[DeskStats](https://github.com/Ribeiro-MD/DeskStats)** | Shows a PC's CPU, GPU, RAM and temperatures in an Android widget | Android, Linux |
 | **[Voxel2Pixel](https://voxel2pixel.vercel.app/)** | Converts 3D models and images into pixel art and spritesheets | Web |
-| **[Minecraft mods](https://www.curseforge.com/members/ribeiromd/projects)** | Mods published on CurseForge | Minecraft Java |
+| **[Minecraft mods](https://www.curseforge.com/members/ribeiromd/projects)** | Mods published on [CurseForge](https://www.curseforge.com/members/ribeiromd/projects) | Minecraft Java |
 
 **Currently working on** [Toco-Kid](https://toco-kid.vercel.app/), a pixel-art survival RPG.
 
