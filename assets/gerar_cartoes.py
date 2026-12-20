@@ -56,7 +56,7 @@ rrrrrrrrrrrr
 
 CARTOES = [
     ("CamWire", WEBCAM, ["Your Android phone as a", "webcam for your Linux PC"], "Python", "Android + Linux"),
-    ("DMR-Remote", TERMINAL, ["Control your PC and AI", "agents from your phone"], "Python", "Android + Arch"),
+    ("DMR Remote", TERMINAL, ["Control your PC and AI", "agents from your phone"], "Python", "Android + Arch"),
     ("DeskStats", BARRAS, ["CPU, GPU, RAM and temps", "in an Android widget"], "Python", "Android + Linux"),
 ]
 
@@ -83,4 +83,4 @@ def cartao(cores, nome, icone, texto, linguagem, plataformas):
 
 for c in CARTOES:
     for sufixo, cores in TEMAS.items():
-        (AQUI / f"card-{c[0].lower()}{sufixo}.svg").write_text(cartao(cores, *c))
+        (AQUI / f"card-{c[0].lower().replace(" ", "-")}{sufixo}.svg").write_text(cartao(cores, *c))
