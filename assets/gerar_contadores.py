@@ -4,7 +4,7 @@ import pathlib
 AQUI = pathlib.Path(__file__).parent
 ROXO = "#3b3557"
 TEXTO = {"": "#f0f6fc", "-light": "#1e1b2e"}  # modo escuro e modo claro
-# ficheiro, texto, número (None: o número vem do shields.io, ao lado), largura do texto
+# ficheiro, texto, número (None: o número vem do Worker em contador/, ao lado), largura do texto
 CONTADORES = [
     ("visitors-badge", "VISITORS", None, 80),
     ("websites", "WEBSITES BUILT", "14", 138),
@@ -15,7 +15,7 @@ for ficheiro, texto, numero, largura in CONTADORES:
     caixa = largura + 24
     total = caixa + (42 if numero else 0)
     bloco = (f'<rect x="{caixa}" width="42" height="28" fill="{ROXO}"/>'
-             f'<text x="{caixa + 20}" y="17.5" text-anchor="middle" font-size="10" font-weight="bold" textLength="17" fill="#fff">{numero}</text>'
+             f'<text x="{caixa + 20}" y="19" text-anchor="middle" font-size="13" font-weight="bold" fill="#fff">{numero}</text>'
              if numero else "")
     rotulo = f"{texto} {numero or ''}".strip().lower()
     for sufixo, cor in TEXTO.items():
