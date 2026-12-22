@@ -1,4 +1,5 @@
 # RibeiroMD
+## Looking for contribuitors for: Windows software; Webapps
 
 **Full-stack developer based in Lisbon, Portugal.**
 I build Android apps, Linux tools, websites and Minecraft mods.
