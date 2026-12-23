@@ -1,5 +1,6 @@
 {
   "name": "contador-visitas",
   "main": "worker.js",
-  "compatibility_date": "2026-12-01"
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [{ "binding": "DB", "database_name": "contador-visitas", "database_id": "d72fc82b-765f-4b43-86e1-d5d5211ae9ad" }]
 }
