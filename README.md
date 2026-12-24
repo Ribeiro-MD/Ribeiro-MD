@@ -16,7 +16,7 @@ I build Android apps, Linux tools, websites and Minecraft mods.
 | **[Voxel2Pixel](https://voxel2pixel.vercel.app/)** | Converts 3D models and images into pixel art and spritesheets | Web |
 | **[Minecraft mods](https://www.curseforge.com/members/ribeiromd/projects)** | Mods published on [CurseForge](https://www.curseforge.com/members/ribeiromd/projects) | Minecraft Java |
 
-**Currently working on** [Toco-Kid](https://toco-kid.vercel.app/), a pixel-art survival RPG.
+**Currently working on** PenDrive, a OpenSource universal console to a usb stick.
 
 ## Tech stack
 
